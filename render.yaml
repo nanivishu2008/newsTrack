@@ -2,11 +2,11 @@ services:
   # -------------------------
   # PostgreSQL Database
   # -------------------------
-  - type: psql
-    name: newstrack-db
-    plan: free # Change to standard if free tier is unavailable or you need more resources
-    databaseName: newstrack
-    user: newstrack_user
+  # - type: psql
+  #   name: newstrack-db
+  #   plan: free # Change to standard if free tier is unavailable or you need more resources
+  #   databaseName: newstrack
+  #   user: newstrack_user
 
   # -------------------------
   # FastAPI Backend
